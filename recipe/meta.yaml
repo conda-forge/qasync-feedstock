@@ -1,13 +1,13 @@
 {% set name = "qasync" %}
-{% set version = "0.28.0" %}
-{% set sha256 = "6f7f1f18971f59cb259b107218269ba56e3ad475ec456e54714b426a6e30b71d" %}
+{% set version = "0.29.0" %}
+{% set sha256 = "711602227d23f3a93ad0d8ce3653adf0f0d3b7c487625fb8f3a96410124088ca" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
   sha256: {{ sha256 }}
 
 build:
